@@ -1,0 +1,6 @@
+# Bỏ qua các file môi trường và credentials
+.env
+gcloud-credentials.json
+
+# Bỏ qua thư mục node_modules (rất nặng và không cần thiết)
+node_modules
